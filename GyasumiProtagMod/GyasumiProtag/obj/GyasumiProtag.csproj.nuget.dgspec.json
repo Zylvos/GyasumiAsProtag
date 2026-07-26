@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\GyasumiProtagMod\\GyasumiProtag\\GyasumiProtag.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\GyasumiProtagMod\\GyasumiProtag\\GyasumiProtag.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\GyasumiProtagMod\\GyasumiProtag\\GyasumiProtag.csproj",
+        "projectName": "GyasumiProtag",
+        "projectPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\GyasumiProtagMod\\GyasumiProtag\\GyasumiProtag.csproj",
+        "packagesPath": "C:\\Users\\Zylvos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\GyasumiProtagMod\\GyasumiProtag\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Zylvos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-windows7.0": {
+            "targetAlias": "net9.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\CriFs.V2.Hook.ReloadedII\\Interfaces\\CriFs.V2.Hook.Interfaces\\CriFs.V2.Hook.Interfaces.csproj": {
+                "projectPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\CriFs.V2.Hook.ReloadedII\\Interfaces\\CriFs.V2.Hook.Interfaces\\CriFs.V2.Hook.Interfaces.csproj"
+              },
+              "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\FileEmulationFramework\\Emulator\\Interfaces\\SPD.File.Emulator.Interfaces\\SPD.File.Emulator.Interfaces.csproj": {
+                "projectPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\FileEmulationFramework\\Emulator\\Interfaces\\SPD.File.Emulator.Interfaces\\SPD.File.Emulator.Interfaces.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0-windows7.0": {
+          "targetAlias": "net9.0-windows",
+          "dependencies": {
+            "P5R.CostumeFramework.Interfaces": {
+              "target": "Package",
+              "version": "[1.0.0, )"
+            },
+            "Reloaded.Mod.Interfaces": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[2.4.0, )"
+            },
+            "Reloaded.SharedLib.Hooks": {
+              "target": "Package",
+              "version": "[1.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\CriFs.V2.Hook.ReloadedII\\Interfaces\\CriFs.V2.Hook.Interfaces\\CriFs.V2.Hook.Interfaces.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\CriFs.V2.Hook.ReloadedII\\Interfaces\\CriFs.V2.Hook.Interfaces\\CriFs.V2.Hook.Interfaces.csproj",
+        "projectName": "CriFs.V2.Hook.Interfaces",
+        "projectPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\CriFs.V2.Hook.ReloadedII\\Interfaces\\CriFs.V2.Hook.Interfaces\\CriFs.V2.Hook.Interfaces.csproj",
+        "packagesPath": "C:\\Users\\Zylvos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\CriFs.V2.Hook.ReloadedII\\Interfaces\\CriFs.V2.Hook.Interfaces\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Zylvos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "CriFsV2Lib.Definitions": {
+              "target": "Package",
+              "version": "[1.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\FileEmulationFramework\\Emulator\\Interfaces\\SPD.File.Emulator.Interfaces\\SPD.File.Emulator.Interfaces.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\FileEmulationFramework\\Emulator\\Interfaces\\SPD.File.Emulator.Interfaces\\SPD.File.Emulator.Interfaces.csproj",
+        "projectName": "SPD.File.Emulator.Interfaces",
+        "projectPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\FileEmulationFramework\\Emulator\\Interfaces\\SPD.File.Emulator.Interfaces\\SPD.File.Emulator.Interfaces.csproj",
+        "packagesPath": "C:\\Users\\Zylvos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Zylvos\\Desktop\\RoseAndViolet\\GyasumiAsProtag\\Interfaces\\FileEmulationFramework\\Emulator\\Interfaces\\SPD.File.Emulator.Interfaces\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Zylvos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
