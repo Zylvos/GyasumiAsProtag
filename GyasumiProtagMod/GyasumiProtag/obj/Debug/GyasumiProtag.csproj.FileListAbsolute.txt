@@ -18,3 +18,4 @@ C:\Users\Zylvos\Desktop\RoseAndViolet\GyasumiAsProtag\GyasumiProtagMod\GyasumiPr
 C:\Users\Zylvos\Desktop\RoseAndViolet\GyasumiAsProtag\GyasumiProtagMod\GyasumiProtag\obj\Debug\refint\GyasumiProtag.dll
 C:\Users\Zylvos\Desktop\RoseAndViolet\GyasumiAsProtag\GyasumiProtagMod\GyasumiProtag\obj\Debug\GyasumiProtag.pdb
 C:\Users\Zylvos\Desktop\RoseAndViolet\GyasumiAsProtag\GyasumiProtagMod\GyasumiProtag\obj\Debug\ref\GyasumiProtag.dll
+C:\Users\Zylvos\Desktop\RoseAndViolet\GyasumiAsProtag\GyasumiProtagMod\GyasumiProtag\obj\Debug\GyasumiProtag.sourcelink.json

@@ -68,7 +68,10 @@ public class Mod : ModBase // <= Do not Remove.
             if (spdEmuCtl == null || !spdEmuCtl.TryGetTarget(out var spdEmu)) { _logger.WriteLine("SPD Emu missing → SPD merges broken.", System.Drawing.Color.Red); return; }
 
             // Exit model (black leotard)
+            if (_configuration.PhantomSuitValue == Config.PhantomSuit.Default)
+            {
             BindAllFilesIn(Path.Combine("OptionalModFiles", "ExitModel"), modDir, criFsApi, modId);
+            }
 
             // Leotard Overhaul (Pure White or Red and Gold)
             if (_configuration.PhantomSuitValue == Config.PhantomSuit.PureWhite || _configuration.PhantomSuitValue == Config.PhantomSuit.RedGold)
@@ -284,7 +287,22 @@ public class Mod : ModBase // <= Do not Remove.
 
             // EPIC colorful party panel
             if (_configuration.ColorPartyPanelRV)
-                spdEmu.AddDirectory(Path.Combine(modDir, "OptionalModFiles", "EPICPartyPanel", "SPD"));
+            {
+                    string PTPartyPanelFolder = "";
+                    if (_configuration.PhantomSuitValue == Config.PhantomSuit.Default)
+                        {
+                            PTPartyPanelFolder = "BlackLeotard";
+                        }
+                    else if (_configuration.PhantomSuitValue == Config.PhantomSuit.PureWhite)
+                        {
+                            PTPartyPanelFolder = "PureWhite";
+                        }
+                    else if (_configuration.PhantomSuitValue == Config.PhantomSuit.RedGold)
+                        {
+                            PTPartyPanelFolder = "RedWhite";
+                        }                    
+                spdEmu.AddDirectory(Path.Combine(modDir, "OptionalModFiles", "EPICPartyPanel", PTPartyPanelFolder, "SPD"));
+            }
 
             // Menu artworks
             /*if (_configuration.HeroTexValue == Config.HeroTexRV.NeptuneRV)

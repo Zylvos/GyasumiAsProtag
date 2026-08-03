@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GyasumiProtag")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7e9962ddfac59103cd2f752c3cdbe330a5565ab9")]
 [assembly: System.Reflection.AssemblyProductAttribute("GyasumiProtag")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GyasumiProtag")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

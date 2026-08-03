@@ -84,7 +84,7 @@ public class Config : Configurable<Config>
             [Display(Name = "Shujin's turtleneck and suspenders")]
             WinterUnifTurtleSuspendRV,
 
-            [Display(Name = "Beige Kotomo's Shujin uniform")]
+            [Display(Name = "Kotomo's beige Shujin uniform")]
             WinterUnifKotomoBeigeRV,            
         }
 
@@ -99,7 +99,7 @@ public class Config : Configurable<Config>
             [Display(Name = "Yukiko's winter casual")]
             YukikoWinterCasualRV,
 
-            [Display(Name = "Yukiko's winter casual (Red ribbon)")]
+            [Display(Name = "Yukiko's winter casual (Pink ribbon)")]
             YukikoWinterCasualRedRV,
 
             [Display(Name = "Yukari's winter casual")]
@@ -216,7 +216,7 @@ public class Config : Configurable<Config>
 
         public enum TracksuitRV
         {
-            [Display(Name = "Pink tank top (Default)")]
+            [Display(Name = "Default")]
             Default,
 
             [Display(Name = "Black Tracksuit")]
