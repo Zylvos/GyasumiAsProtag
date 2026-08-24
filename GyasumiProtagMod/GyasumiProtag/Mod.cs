@@ -250,40 +250,30 @@ public class Mod : ModBase // <= Do not Remove.
                 }
 
             // Bustup
-            /*if (_configuration.BustupValue != Config.BustupRV.Default)
+            // This is a placeholder for future recolors
+            // Base = PT bustup not replaced
+            if (_configuration.BustupValue != Config.BustupRV.Default)
                 {
                     string BustupFolder = "";
                     string BustupSubFolder = "";
                     if (_configuration.PhantomSuitValue == Config.PhantomSuit.PureWhite)
                         {
-                            BustupSubFolder = "PureWhite";
+                            BustupSubFolder = "Base";
                         }
                     else if (_configuration.PhantomSuitValue == Config.PhantomSuit.RedGold)
                         {
-                            BustupSubFolder = "RedWhite";
+                            BustupSubFolder = "Base";
                         }
                     else if (_configuration.PhantomSuitValue == Config.PhantomSuit.Default)
                         {
                             BustupSubFolder = "BlackLeotard";
                         }
-                    if (_configuration.BustupValue == Config.BustupRV.L7M3RV)
+                    if (_configuration.BustupValue == Config.BustupRV.L7M3gya)
                         {
                         BustupFolder = "L7M3";
                         }
-                    else if (_configuration.BustupValue == Config.BustupRV.L7M3V2RV)
-                        {
-                        BustupFolder = "L7M3V2";    
-                        }
-                    else if (_configuration.BustupValue == Config.BustupRV.LegacyV1)
-                        {
-                        BustupFolder = "LegacyV1";    
-                        }
-                    else if (_configuration.BustupValue == Config.BustupRV.LegacyV2)
-                        {
-                        BustupFolder = "LegacyV2";    
-                        }
                     BindAllFilesIn(Path.Combine("OptionalModFiles", "Bustup", BustupFolder, BustupSubFolder), modDir, criFsApi, modId);
-                }*/
+                }
 
             // EPIC colorful party panel
             if (_configuration.ColorPartyPanelRV)
@@ -357,12 +347,18 @@ public class Mod : ModBase // <= Do not Remove.
                     BindAllFilesIn(Path.Combine("OptionalModFiles", "StudentID", StudentIDFolder), modDir, criFsApi, modId);
                 }
 
-            // Pink background AOA Shard
-            if (_configuration.AOAShardRV)
+            // AOA Shard
+            // This is a placeholder for future recolors
+            // Also replaces the wanted artwork
+            if (_configuration.AOAShardGyaValue != Config.AOAShardGya.Default)
                 {
-                    //string AOAShardFolder = "";
+                    string AOAShardFolder = "";
                     string AOAShardSubFolder = "";
-                    if (_configuration.PhantomSuitValue == Config.PhantomSuit.PureWhite)
+                    if (_configuration.AOAShardGyaValue == Config.AOAShardGya.AOAShardL7M3gya)
+                        {
+                        AOAShardFolder = "L7M3";
+                        }        
+                    /*if (_configuration.PhantomSuitValue == Config.PhantomSuit.PureWhite)
                         {
                             AOAShardSubFolder = "PureWhite";
                         }
@@ -373,13 +369,57 @@ public class Mod : ModBase // <= Do not Remove.
                     else if (_configuration.PhantomSuitValue == Config.PhantomSuit.Default)
                         {
                             AOAShardSubFolder = "BlackLeotard";
+                        }*/
+                    BindAllFilesIn(Path.Combine("OptionalModFiles", "AOAShard", AOAShardFolder, "BlackLeotard"), modDir, criFsApi, modId);
+                }
+
+            // Pink background AOA Shard
+            // Placeholder for future recolors
+            if (_configuration.AOAShardRV)
+                {
+                    string AOAShardFolder2 = "Base";
+                    string AOAShardSubFolder2 = "";
+                    if (_configuration.PhantomSuitValue == Config.PhantomSuit.PureWhite)
+                        {
+                            AOAShardSubFolder2 = "PureWhite";
                         }
-                    BindAllFilesIn(Path.Combine("OptionalModFiles", "AOAShard", "PinkAOAShard", AOAShardSubFolder), modDir, criFsApi, modId);
+                    else if (_configuration.PhantomSuitValue == Config.PhantomSuit.RedGold)
+                        {
+                            AOAShardSubFolder2 = "RedWhite";
+                        }
+                    else if (_configuration.PhantomSuitValue == Config.PhantomSuit.Default)
+                        {
+                            AOAShardSubFolder2 = "BlackLeotard";
+                        }
+                    if (_configuration.AOAShardGyaValue == Config.AOAShardGya.AOAShardL7M3gya)
+                        {
+                        AOAShardFolder2 = "L7M3";
+                        AOAShardSubFolder2 = "BlackLeotard";                        
+                        }                  
+                    BindAllFilesIn(Path.Combine("OptionalModFiles", "PinkAOAShard", AOAShardFolder2, AOAShardSubFolder2), modDir, criFsApi, modId);
+                }
+
+            // Cutin
+            if (_configuration.CutinGyaValue != Config.CutinGya.Default)
+                {
+                    string CutinFolder = "";
+                    if (_configuration.CutinGyaValue == Config.CutinGya.CutinL7M3gya)
+                        {
+                        CutinFolder = "L7M3";
+                        }        
+                    BindAllFilesIn(Path.Combine("OptionalModFiles", "Cutin", CutinFolder), modDir, criFsApi, modId);
                 }
 
             // Pink background cutin
             if (_configuration.CutinRV)
-                BindAllFilesIn(Path.Combine("OptionalModFiles", "Cutin", "PinkCutin"), modDir, criFsApi, modId);
+                {
+                    string CutinFolder2 = "Base";
+                    if (_configuration.CutinGyaValue == Config.CutinGya.CutinL7M3gya)
+                        {
+                        CutinFolder2 = "L7M3";
+                        }     
+                    BindAllFilesIn(Path.Combine("OptionalModFiles", "PinkCutin", CutinFolder2), modDir, criFsApi, modId);
+                }
 
     }
 
